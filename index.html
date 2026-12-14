@@ -1,64 +1,370 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ashley Dennis | Home</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashley Dennis | Systems Engineering Portfolio</title>
+<meta name="description" content="Ashley Dennis, Computer Engineering at Florida A&amp;M University (Class of 2027). Systems engineering, signal processing and hardware integration projects.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23110A11' stroke='%23FF7EB6' stroke-width='3'/><text x='32' y='42' font-size='28' text-anchor='middle' fill='%23FF7EB6' font-family='Georgia' font-style='italic'>ad</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#110A11}
+a{color:#FF8EC2;text-decoration:none}a:hover{color:#FFC2DD}
+@keyframes rise{from{opacity:0;transform:translateY(48px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes heroIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: no-preference){
+.hero-in{animation:heroIn .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+}
+</style>
+<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="index.html">AD</a>
-    <nav class="links">
-      <a class="active" href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a class="pill" href="resume.html">Resume</a>
-    </nav>
-  </header>
+<div style="background: #110A11; color: #F6E9EF; font-family: 'DM Sans', system-ui, sans-serif; font-size: 16px; line-height: 1.65; min-height: 100vh">
 
-  <main class="container">
-    <p class="eyebrow">Computer Engineering • Mathematics</p>
-    <h1>Ashley Dennis</h1>
-    <p class="subhead">
-      Student engineer focused on <span class="accent">embedded systems</span>, <span class="accent">digital design</span>,
-      and building practical tech with real-world impact.
-    </p>
+<nav style="max-width: 1200px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<a href="#home" aria-label="Ashley Dennis, home" style="width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid #FF7EB6; display: flex; align-items: center; justify-content: center; font-family: Fraunces, serif; font-style: italic; font-size: 22px; color: #FF7EB6">ad</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 15px">
+<a href="#home" style="color: #D9C4CF; padding: 10px 0">Home</a>
+<a href="#about" style="color: #D9C4CF; padding: 10px 0">About</a>
+<a href="#experience" style="color: #D9C4CF; padding: 10px 0">Experience</a>
+<a href="#projects" style="color: #D9C4CF; padding: 10px 0">Projects</a>
+<a href="#skills" style="color: #D9C4CF; padding: 10px 0">Skills</a>
+<a href="#honors" style="color: #D9C4CF; padding: 10px 0">Honors</a>
+<a href="#contact" style="color: #D9C4CF; padding: 10px 0">Contact</a>
+</div>
+</nav>
 
-    <div class="row">
-      <a class="btn" href="projects.html">View Projects</a>
-      <a class="btn ghost" href="about.html">About Me</a>
-      <a class="btn ghost" href="resume.html">Resume</a>
-    </div>
+<header id="home" style="position: relative; overflow: hidden; min-height: 640px; display: flex; align-items: center; justify-content: center; padding: 64px 24px 96px; box-sizing: border-box">
+<span aria-hidden="true" style="position:absolute;left:24.40%;top:44.32%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.60"></span>
+<span aria-hidden="true" style="position:absolute;left:58.94%;top:41.08%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.47"></span>
+<span aria-hidden="true" style="position:absolute;left:49.86%;top:23.51%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.70"></span>
+<span aria-hidden="true" style="position:absolute;left:17.62%;top:5.01%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.86"></span>
+<span aria-hidden="true" style="position:absolute;left:95.57%;top:18.91%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.55"></span>
+<span aria-hidden="true" style="position:absolute;left:17.04%;top:98.56%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.57"></span>
+<span aria-hidden="true" style="position:absolute;left:15.36%;top:77.28%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.51"></span>
+<span aria-hidden="true" style="position:absolute;left:23.86%;top:88.41%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.58"></span>
+<span aria-hidden="true" style="position:absolute;left:75.89%;top:65.28%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.38"></span>
+<span aria-hidden="true" style="position:absolute;left:4.77%;top:41.23%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.71"></span>
+<span aria-hidden="true" style="position:absolute;left:43.83%;top:49.58%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.56"></span>
+<span aria-hidden="true" style="position:absolute;left:26.41%;top:23.67%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.75"></span>
+<span aria-hidden="true" style="position:absolute;left:76.67%;top:85.84%;width:3px;height:3px;border-radius:50%;background:#FF7EB6;opacity:0.88"></span>
+<span aria-hidden="true" style="position:absolute;left:64.03%;top:55.45%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.31"></span>
+<span aria-hidden="true" style="position:absolute;left:39.36%;top:68.59%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.74"></span>
+<span aria-hidden="true" style="position:absolute;left:35.98%;top:58.58%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.56"></span>
+<span aria-hidden="true" style="position:absolute;left:45.63%;top:87.23%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.65"></span>
+<span aria-hidden="true" style="position:absolute;left:89.63%;top:26.45%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.31"></span>
+<span aria-hidden="true" style="position:absolute;left:66.03%;top:86.96%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.44"></span>
+<span aria-hidden="true" style="position:absolute;left:8.18%;top:2.10%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.62"></span>
+<span aria-hidden="true" style="position:absolute;left:49.40%;top:5.20%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.47"></span>
+<span aria-hidden="true" style="position:absolute;left:23.03%;top:29.61%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.77"></span>
+<span aria-hidden="true" style="position:absolute;left:0.09%;top:62.40%;width:3px;height:3px;border-radius:50%;background:#FF7EB6;opacity:0.35"></span>
+<span aria-hidden="true" style="position:absolute;left:41.47%;top:0.84%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.75"></span>
+<span aria-hidden="true" style="position:absolute;left:93.03%;top:71.70%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.68"></span>
+<span aria-hidden="true" style="position:absolute;left:88.11%;top:8.29%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.34"></span>
+<span aria-hidden="true" style="position:absolute;left:60.04%;top:43.95%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.53"></span>
+<span aria-hidden="true" style="position:absolute;left:42.16%;top:12.03%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.84"></span>
+<span aria-hidden="true" style="position:absolute;left:67.79%;top:45.84%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.88"></span>
+<span aria-hidden="true" style="position:absolute;left:70.28%;top:78.73%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.85"></span>
+<span aria-hidden="true" style="position:absolute;left:82.95%;top:44.03%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.35"></span>
+<span aria-hidden="true" style="position:absolute;left:39.14%;top:75.06%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.77"></span>
+<span aria-hidden="true" style="position:absolute;left:72.18%;top:5.17%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.52"></span>
+<span aria-hidden="true" style="position:absolute;left:15.41%;top:67.69%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.40"></span>
+<span aria-hidden="true" style="position:absolute;left:2.16%;top:95.95%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.61"></span>
+<span aria-hidden="true" style="position:absolute;left:18.39%;top:65.76%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.44"></span>
+<span aria-hidden="true" style="position:absolute;left:59.92%;top:39.54%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.80"></span>
+<span aria-hidden="true" style="position:absolute;left:89.41%;top:56.84%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.35"></span>
+<span aria-hidden="true" style="position:absolute;left:40.20%;top:51.00%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.50"></span>
+<span aria-hidden="true" style="position:absolute;left:74.16%;top:45.62%;width:3px;height:3px;border-radius:50%;background:#FF7EB6;opacity:0.63"></span>
+<span aria-hidden="true" style="position:absolute;left:22.32%;top:39.00%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.32"></span>
+<span aria-hidden="true" style="position:absolute;left:85.11%;top:2.90%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.62"></span>
+<span aria-hidden="true" style="position:absolute;left:73.24%;top:49.21%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.44"></span>
+<span aria-hidden="true" style="position:absolute;left:38.23%;top:94.60%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.78"></span>
+<span aria-hidden="true" style="position:absolute;left:13.40%;top:72.39%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.65"></span>
+<span aria-hidden="true" style="position:absolute;left:32.09%;top:15.93%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.85"></span>
+<span aria-hidden="true" style="position:absolute;left:27.64%;top:58.54%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.38"></span>
+<span aria-hidden="true" style="position:absolute;left:33.36%;top:33.56%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.63"></span>
+<span aria-hidden="true" style="position:absolute;left:82.61%;top:74.32%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.62"></span>
+<span aria-hidden="true" style="position:absolute;left:8.71%;top:14.15%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.53"></span>
+<span aria-hidden="true" style="position:absolute;left:44.99%;top:86.39%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.56"></span>
+<span aria-hidden="true" style="position:absolute;left:34.45%;top:24.79%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.45"></span>
+<span aria-hidden="true" style="position:absolute;left:34.68%;top:97.74%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.79"></span>
+<span aria-hidden="true" style="position:absolute;left:46.27%;top:15.66%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.59"></span>
+<span aria-hidden="true" style="position:absolute;left:56.94%;top:21.54%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.65"></span>
+<span aria-hidden="true" style="position:absolute;left:0.01%;top:48.72%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.58"></span>
+<span aria-hidden="true" style="position:absolute;left:9.94%;top:8.83%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.48"></span>
+<span aria-hidden="true" style="position:absolute;left:87.43%;top:16.72%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.30"></span>
+<span aria-hidden="true" style="position:absolute;left:75.10%;top:57.01%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.85"></span>
+<span aria-hidden="true" style="position:absolute;left:61.55%;top:6.29%;width:3px;height:3px;border-radius:50%;background:#FF7EB6;opacity:0.68"></span>
+<span aria-hidden="true" style="position:absolute;left:59.56%;top:14.34%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.71"></span>
+<span aria-hidden="true" style="position:absolute;left:12.20%;top:32.56%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.33"></span>
+<span aria-hidden="true" style="position:absolute;left:52.81%;top:94.31%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.35"></span>
+<span aria-hidden="true" style="position:absolute;left:14.71%;top:32.91%;width:2px;height:2px;border-radius:50%;background:#FF7EB6;opacity:0.37"></span>
+<span aria-hidden="true" style="position:absolute;left:31.24%;top:81.69%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.58"></span>
+<span aria-hidden="true" style="position:absolute;left:35.73%;top:73.99%;width:1.5px;height:1.5px;border-radius:50%;background:#F6E9EF;opacity:0.58"></span>
+<span aria-hidden="true" style="position:absolute;left:61.52%;top:43.15%;width:1.5px;height:1.5px;border-radius:50%;background:#FF7EB6;opacity:0.58"></span>
+<span aria-hidden="true" style="position:absolute;left:41.94%;top:22.49%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.77"></span>
+<span aria-hidden="true" style="position:absolute;left:10.32%;top:45.35%;width:2px;height:2px;border-radius:50%;background:#F6E9EF;opacity:0.75"></span>
+<span aria-hidden="true" style="position:absolute;left:28.38%;top:0.00%;width:3px;height:3px;border-radius:50%;background:#F6E9EF;opacity:0.57"></span>
+<div class="hero-in" style="position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; max-width: 820px">
+<div style="font-size: 14px; font-weight: 500; letter-spacing: 0.16em; color: #FF7EB6">FLORIDA A&amp;M UNIVERSITY — CLASS OF 2027</div>
+<h1 style="margin: 0; font-family: Fraunces, serif; font-weight: 600; font-size: clamp(52px, 8vw, 96px); line-height: 1.02; letter-spacing: -0.02em; color: #FBEFF4">Ashley Dennis</h1>
+<p style="margin: 0; font-size: 20px; color: #C9AFBD">Systems Engineering · Signal Processing · Hardware Integration</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 16px">
+<a href="#projects" style="background: #FF7EB6; color: #2A0B1C; font-weight: 700; padding: 14px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box">View Projects</a>
+<a href="#contact" style="border: 1.5px solid #FF7EB6; color: #FF7EB6; font-weight: 700; padding: 13px 30px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Get in Touch</a>
+</div>
+</div>
+<a href="#about" aria-label="Scroll to About" style="position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); color: #FF7EB6; padding: 10px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+</header>
 
-    <hr class="sep" />
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; align-items: center; gap: 24px"><h2 style="margin: 0; font-family: Fraunces, serif; font-size: 44px">About</h2><div style="flex: 1; height: 1px; background: #3A2333"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 48px">
+<div class="reveal" style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px; color: #D9C4CF; font-size: 17px">
+<p style="margin: 0">I'm a senior studying Computer Engineering at Florida A&amp;M University, graduating in May 2027. My work sits where software meets hardware: cleaning up signals in MATLAB, programming microcontrollers in C, designing digital logic in VHDL, and building a processor from scratch.</p>
+<p style="margin: 0">I've worked as a Manufacturing Engineering Intern on Boeing 737 electrical systems and as a bp HBCU Fellow researching AI. Right now I lead my Senior Design team building a race car you control with your mind. I love bringing people together around a hard problem and making complex systems easy to understand.</p>
+<p style="margin: 0; color: #F6E9EF">I want to build my career in <span style="color: #FF7EB6; font-weight: 700">systems engineering</span>. At Boeing I worked alongside systems engineers and saw how they connect every team around one design: setting the requirements, weighing tradeoffs and making sure all the pieces work together. That big-picture role is exactly where I want to be.</p>
+<p style="margin: 0">Outside of school, I love trying new foods, doing Pilates, hiking, and playing pickleball with my friends.</p>
+</div>
+<div style="flex: 1 1 320px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 2px"><div style="font-family: Fraunces, serif; font-size: 40px; line-height: 1.1; color: #FF7EB6">2</div><div style="font-size: 14px; color: #C9AFBD">Engineering internships</div></div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 2px"><div style="font-family: Fraunces, serif; font-size: 40px; line-height: 1.1; color: #FF7EB6">6+</div><div style="font-size: 14px; color: #C9AFBD">Projects</div></div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 2px"><div style="font-family: Fraunces, serif; font-size: 40px; line-height: 1.1; color: #FF7EB6">6</div><div style="font-size: 14px; color: #C9AFBD">Person team I lead</div></div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 2px"><div style="font-family: Fraunces, serif; font-size: 40px; line-height: 1.1; color: #FF7EB6">4</div><div style="font-size: 14px; color: #C9AFBD">Engineering societies</div></div>
+</div>
+</div>
+</section>
 
-    <div class="grid-2">
-      <section class="card">
-        <h2>Quick intro</h2>
-        <p class="muted">
-          I’m a student at the FAMU-FSU College of Engineering. I love hands-on work—labs, debugging,
-          and building things that actually run on hardware.
-        </p>
-        <p class="muted">
-          I’m currently building my portfolio for internships in hardware/embedded/FPGA.
-        </p>
-      </section>
+<section id="experience" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; align-items: center; gap: 24px"><h2 style="margin: 0; font-family: Fraunces, serif; font-size: 44px">Experience</h2><div style="flex: 1; height: 1px; background: #3A2333"></div></div>
+<div style="border-left: 1px solid #3A2333; margin-left: 6px; display: flex; flex-direction: column; gap: 44px">
+<div class="reveal" style="position: relative; padding-left: 36px; display: flex; flex-direction: column; gap: 4px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: #FF7EB6; box-shadow: 0 0 12px #FF7EB6"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #FF7EB6">Aug 2026 — Present</div>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.3">Project Manager, Senior Design</h3>
+<div style="color: #A98C9B; font-size: 15px">Florida A&amp;M University — Neuro-Brain Racing Platform</div>
+<ul style="margin: 8px 0 0; padding-left: 20px; color: #D9C4CF; display: flex; flex-direction: column; gap: 6px">
+<li>Lead a six-person team, keep everyone on schedule, and serve as the main contact for our advisors and sponsors.</li>
+<li>Define the system requirements for how brain signals are processed and turned into motor commands, and weigh architecture options for the car's controller.</li>
+<li>Run design reviews and manage the parts list and budget so the hardware comes together on time.</li>
+</ul>
+</div>
+<div class="reveal" style="position: relative; padding-left: 36px; display: flex; flex-direction: column; gap: 4px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: #FF7EB6; box-shadow: 0 0 12px #FF7EB6"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #FF7EB6">May 2026 — Aug 2026</div>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.3">Manufacturing Engineering Intern, Electrical Systems</h3>
+<div style="color: #A98C9B; font-size: 15px">Boeing — San Diego, CA</div>
+<ul style="margin: 8px 0 0; padding-left: 20px; color: #D9C4CF; display: flex; flex-direction: column; gap: 6px">
+<li>Acted as a bridge between engineering, quality and manufacturing to standardize about 180 installation plans, using internal AI tools to choose the right views, fastener details and graphics.</li>
+<li>Used Siemens IVT to inspect 3D models of the aircraft, spot parts that would clash during installation, and make clear, standard graphics for the build teams.</li>
+<li>Reviewed the wiring drawings and install plans for the Boeing 737 against the engineering requirements, catching mistakes before they reached the factory floor.</li>
+</ul>
+</div>
+<div class="reveal" style="position: relative; padding-left: 36px; display: flex; flex-direction: column; gap: 4px">
+<span aria-hidden="true" style="position: absolute; left: -6px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: #FF7EB6; box-shadow: 0 0 12px #FF7EB6"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #FF7EB6">Jun 2024 — Aug 2024</div>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.3">bp HBCU Fellow, Digital Science</h3>
+<div style="color: #A98C9B; font-size: 15px">bp — Houston, TX</div>
+<ul style="margin: 8px 0 0; padding-left: 20px; color: #D9C4CF; display: flex; flex-direction: column; gap: 6px">
+<li>Tested a newer type of AI model (Kolmogorov-Arnold Networks) against standard neural networks, comparing how accurate, how explainable and how fast to train each one is.</li>
+<li>Looked for places where AI could help bp's operations, and presented my findings and recommendations to engineers and business leaders.</li>
+</ul>
+</div>
+</div>
+</section>
 
-      <aside class="card">
-        <h2>Links</h2>
-        <p class="muted">Replace these with your real links.</p>
-        <div class="row">
-          <a class="tag" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a class="tag" href="#" target="_blank" rel="noreferrer">GitHub</a>
-          <a class="tag" href="mailto:yourname@email.com">Email</a>
-        </div>
-      </aside>
-    </div>
+<section id="projects" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; align-items: center; gap: 24px"><h2 style="margin: 0; font-family: Fraunces, serif; font-size: 44px">Projects</h2><div style="flex: 1; height: 1px; background: #3A2333"></div></div>
+<article class="reveal" style="background: #1C1119; border: 1px solid #FF7EB6; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="border: 1px solid #FF7EB6; color: #FF7EB6; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px">Featured · Systems Case Study</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B">Senior Design · Aug 2026 — Now</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 34px; line-height: 1.2">Neuro-Brain Racing Platform</h3>
+<p style="margin: 0; color: #D9C4CF; font-size: 17px; max-width: 860px">A race game you play with your mind: players wear an EEG headset, and the more focused they are, the faster their robot car drives. As project manager for a six-person team, I'm responsible for how the whole system fits together, from brain signal to spinning wheels.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">HOW THE SYSTEM CONNECTS</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch"><div style="flex: 1 1 150px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px; color: #F6E9EF">EEG Headset</span><span style="font-size: 13px; color: #C9AFBD">Neuromaker, reads brain activity</span></div><span aria-hidden="true" style="flex: 0 0 auto; color: #FF7EB6; font-size: 22px; align-self: center">→</span><div style="flex: 1 1 150px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px; color: #F6E9EF">Signal Processing</span><span style="font-size: 13px; color: #C9AFBD">Filters noise, scores focus (C++)</span></div><span aria-hidden="true" style="flex: 0 0 auto; color: #FF7EB6; font-size: 22px; align-self: center">→</span><div style="flex: 1 1 150px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px; color: #F6E9EF">Controller</span><span style="font-size: 13px; color: #C9AFBD">MSP432 turns focus into speed</span></div><span aria-hidden="true" style="flex: 0 0 auto; color: #FF7EB6; font-size: 22px; align-self: center">→</span><div style="flex: 1 1 150px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px; color: #F6E9EF">Motor Driver</span><span style="font-size: 13px; color: #C9AFBD">PWM sets motor power</span></div><span aria-hidden="true" style="flex: 0 0 auto; color: #FF7EB6; font-size: 22px; align-self: center">→</span><div style="flex: 1 1 150px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 700; font-size: 15px; color: #F6E9EF">Race Car</span><span style="font-size: 13px; color: #C9AFBD">Four-wheel robot on the track</span></div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">01 · REQUIREMENTS</div><p style="margin: 0; color: #D9C4CF">Defined what each part of the system must do: how the brain signals get cleaned up and scored, and how fast the controller has to react so the car responds in real time.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">02 · TRADEOFFS</div><p style="margin: 0; color: #D9C4CF">Evaluating whether one MSP432 can handle the motor-speed control on its own, versus splitting the work across separate boards linked wirelessly. Fewer parts means less to go wrong, but only if one chip is fast enough.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">03 · INTEGRATION</div><p style="margin: 0; color: #D9C4CF">Plan how the hardware comes together, pick components, manage the parts list and budget, and run design reviews with our advisors so every piece fits.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">04 · VERIFICATION</div><p style="margin: 0; color: #D9C4CF">We'll test in stages: each part on its own first (clean headset signal, focus score rising when a player concentrates, motor speed matching each command), then the parts connected, then full races. At every stage we'll measure how quickly the car reacts and how reliably more focus means more speed.</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Systems Engineering</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Requirements</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">C++</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">EEG</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">DSP</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">MSP432</span></div>
+</article>
+<article class="reveal" style="background: #1C1119; border: 1px solid #4A2C40; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+<span style="border: 1px solid #E79BFF; color: #E79BFF; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px">Signal Processing · Deep Dive</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B">DSP · Fall 2026</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 34px; line-height: 1.2">Adaptive FIR Echo Equalization</h3>
+<p style="margin: 0; color: #D9C4CF; font-size: 17px; max-width: 860px">An echo happens when a delayed copy of a sound gets mixed back into the original, like on a bad phone call. I built filters in MATLAB that learn on their own how to undo the echo: they guess the clean signal, check how wrong they were, and adjust, thousands of times a second. Then I tested what breaks them, and used one to clean up a recording of my own voice.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">DEMO VIDEO</div>
+<video controls="controls" preload="metadata" poster="assets/dsp_poster.jpg" src="assets/dsp_demo.mp4" style="width: 100%; aspect-ratio: 1280 / 816; border-radius: 16px; background: #000; border: 1px solid #3A2333"></video>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">RESULTS</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<div style="flex: 1 1 140px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px"><div style="font-family: Fraunces, serif; font-size: 28px; line-height: 1.15; color: #FF7EB6">−24.9 dB</div><div style="font-size: 13px; color: #C9AFBD">error on a signal it had never seen</div></div>
+<div style="flex: 1 1 140px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px"><div style="font-family: Fraunces, serif; font-size: 28px; line-height: 1.15; color: #FF7EB6">~600</div><div style="font-size: 13px; color: #C9AFBD">samples to learn the echo</div></div>
+<div style="flex: 1 1 140px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 14px; padding: 14px 16px"><div style="font-family: Fraunces, serif; font-size: 28px; line-height: 1.15; color: #FF7EB6">−6 → −24.4 dB</div><div style="font-size: 13px; color: #C9AFBD">echo removed from my voice (NLMS)</div></div>
+</div>
+<p style="margin: 0; color: #D9C4CF; font-size: 15px">Also ran a one-setting-at-a-time study (step size, filter length, training length, channel and input type) to find exactly where the basic LMS filter fails, and showed why the normalized NLMS version stays stable on real speech.</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #FF7EB6">A LOOK AT THE CODE</div>
+<pre style="margin: 0; background: #0B060B; border: 1px solid #3A2333; border-radius: 16px; padding: 20px 22px; overflow-x: auto; font-family: 'JetBrains Mono', monospace; font-size: 14px; line-height: 1.6; color: #F6E9EF; white-space: pre"><span style="color: #A98C9B">% core of myLMS.m: guess, check, learn, repeat</span>
+for n = 1:N
+    uvec = zeros(L,1);            <span style="color: #A98C9B">% emptying the slot w zeros</span>
+    for k = 1:L
+        if (n-k+1) &gt;= 1
+            uvec(k) = u(n-k+1);
+        end
+    end
+    yhat(n) = w' * uvec;          <span style="color: #A98C9B">% all the knobs added up</span>
+    e(n) = d(n) - yhat(n);        <span style="color: #A98C9B">% right answer - my guess</span>
+    w = w + mu*e(n)*uvec;         <span style="color: #A98C9B">% adjusting based on mistakes</span>
+end</pre>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">MATLAB</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">LMS / NLMS</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Adaptive Filtering</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Signal Recovery</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="assets/Adaptive_FIR_Echo_Equalization_code.zip" target="_blank" rel="noopener" style="background: #FF7EB6; color: #2A0B1C; font-weight: 700; padding: 11px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Download MATLAB code</a><a href="assets/Adaptive_FIR_Echo_Equalization_report.pdf" target="_blank" rel="noopener" style="border: 1.5px solid #FF7EB6; color: #FF7EB6; font-weight: 700; padding: 10px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Read the report (PDF)</a></div>
+</div>
+</article>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 24px">
+<article class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<span style="border: 1px solid #8EC5FF; color: #8EC5FF; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">Computer Architecture</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B; white-space: nowrap">Fall 2025</span>
+</div>
+<a href="assets/legv8.png" target="_blank" rel="noopener" aria-label="Open the full datapath circuit diagram" style="display: flex; align-items: center; justify-content: center; height: 200px; box-sizing: border-box; background: #FFFFFF; border-radius: 12px; padding: 12px"><img src="assets/legv8.png" alt="Logisim diagram of the single-cycle LEGv8 datapath" style="display: block; max-width: 100%; max-height: 100%; object-fit: contain"></a>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.25">Single-Cycle LEGv8 Processor</h3>
+<p style="margin: 0; color: #D9C4CF">Built a working 64-bit processor in Logisim that runs real ARM-style instructions (load, store, add, subtract and branch). I designed every block, from memory and registers to the ALU, then wrote the truth table that tells the control unit which switches to flip for each instruction.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Logisim-Evolution</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">LEGv8</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Control Logic</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Datapath</span></div>
+<a href="assets/LEGv8_Datapath.zip" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #FF7EB6; min-height: 44px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>Download circuit, control table &amp; report</a>
+</article>
+<article class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<span style="border: 1px solid #8EC5FF; color: #8EC5FF; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">Digital Logic Design</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B; white-space: nowrap">Spring 2026</span>
+</div>
+<a href="assets/alu.png" target="_blank" rel="noopener" aria-label="Open the full ALU circuit diagram" style="display: flex; align-items: center; justify-content: center; height: 200px; box-sizing: border-box; background: #FFFFFF; border-radius: 12px; padding: 12px"><img src="assets/alu.png" alt="Logisim circuit diagram of the 32-bit ALU" style="display: block; max-width: 100%; max-height: 100%; object-fit: contain"></a>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.25">32-Bit ALU</h3>
+<p style="margin: 0; color: #D9C4CF">Built the "calculator" at the heart of a processor in Logisim. I started from single-bit full adders, chained 32 of them into a 32-bit adder, built shifters, then combined them into one ALU that can add, subtract, shift, compare and flag overflow. Verified every operation with test vectors.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Logisim-Evolution</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Digital Logic</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Computer Architecture</span></div>
+<a href="assets/ALU32_Logisim.zip" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #FF7EB6; min-height: 44px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>Download circuit files</a>
+</article>
+<article class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<span style="border: 1px solid #FFB38A; color: #FFB38A; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">Embedded Systems</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B; white-space: nowrap">Spring 2026</span>
+</div>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.25">Autonomous Maze Robot</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><div style="flex: 1 1 100px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 12px; padding: 10px 12px"><div style="font-family: Fraunces, serif; font-size: 24px; line-height: 1.15; color: #FF7EB6">100%</div><div style="font-size: 12px; color: #C9AFBD">certification tests passed</div></div><div style="flex: 1 1 100px; background: #2A1824; border: 1px solid #4A2C40; border-radius: 12px; padding: 10px 12px"><div style="font-family: Fraunces, serif; font-size: 24px; line-height: 1.15; color: #FF7EB6">1:16</div><div style="font-size: 12px; color: #C9AFBD">time to finish the maze</div></div></div>
+<p style="margin: 0; color: #D9C4CF">Programmed a TI robot in bare-metal C to drive through a maze on its own, built with my lab partner Matthew Gomez-Morales. It reads 8 infrared sensors, decides whether to go straight or turn gently or sharply, and if it loses the line, spins back toward where it last saw it. LEDs show what it's "thinking" at each moment.</p>
+<pre style="margin: 0; background: #0B060B; border: 1px solid #3A2333; border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #F6E9EF; white-space: pre"><span style="color: #A98C9B">// lost the line? spin to find it</span>
+do {
+    readSensors();
+    sensorsCount();
+    updateRSLKLEDs();
+    timeout++;
+    if (timeout &gt;= MAX_SPINS) { ... } <span style="color: #A98C9B">// give up</span>
+} while (lCount == 0 &amp;&amp; rCount == 0);</pre>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Embedded C</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">MSP432</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">State Machine</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">PWM</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">IR Sensors</span></div>
+<a href="assets/Autonomous_Maze_Robot_Report.pdf" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #FF7EB6; min-height: 44px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>Read the lab report &amp; code</a>
+</article>
+<article class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<span style="border: 1px solid #FF9ECB; color: #FF9ECB; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.4">Software · Game Dev</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A98C9B; white-space: nowrap">Spring 2026</span>
+</div>
+<pre style="margin: 0; background: #0B060B; border: 1px solid #3A2333; border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.6; color: #F6E9EF; white-space: pre"><span style="color: #A98C9B">// one base class, many fighters</span>
+class Character { ... };  <span style="color: #A98C9B">// abstract</span>
+class Player : public Character { ... };
+class Warrior : public Player { ... };
+class Mage    : public Player { ... };
+class Healer  : public Player { ... };
+class Boss    : public Character { ... };</pre>
+<h3 style="margin: 0; font-family: Fraunces, serif; font-size: 24px; line-height: 1.25">Glitter Raid: Queen of the Abyss</h3>
+<p style="margin: 0; color: #D9C4CF">A turn-based fantasy battle game with a full graphical interface, written in object-oriented C++ with SFML. A Warrior, Mage and Healer team up against the Abyss Queen. Each hero shares one base class but fights in its own way, and the game handles errors cleanly instead of crashing.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">C++</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">OOP</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Inheritance</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">Polymorphism</span><span style="background: #2A1824; border-radius: 6px; padding: 3px 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #D9C4CF">SFML</span></div>
+<a href="assets/GlitterRaid_source.zip" target="_blank" rel="noopener" style="margin-top: auto; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #FF7EB6; min-height: 44px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><polyline points="7 10 12 15 17 10"></polyline><path d="M5 21h14"></path></svg>Download source code</a>
+</article>
+</div>
+</section>
 
-    <footer class="footer">© <span id="y"></span> Ashley Dennis</footer>
-  </main>
+<section id="skills" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; align-items: center; gap: 24px"><h2 style="margin: 0; font-family: Fraunces, serif; font-size: 44px">Technical Skills</h2><div style="flex: 1; height: 1px; background: #3A2333"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(196px, 1fr)); gap: 20px">
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">SYSTEMS ENGINEERING</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Requirements Definition</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Architecture Tradeoffs</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Design Reviews</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Bill of Materials</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Cross-Team Integration</span></div>
+</div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">LANGUAGES</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">C</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">C++</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">MATLAB</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">VHDL</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Verilog</span></div>
+</div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">HARDWARE &amp; EMBEDDED</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">MSP432</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">DE1-SoC FPGA</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">RTL Design</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">GPIO</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">PWM</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Oscilloscope</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Multimeter</span></div>
+</div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">TOOLS</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Code Composer Studio</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">QuestaSim</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">ModelSim</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Quartus</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Logisim-Evolution</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Simulink</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Siemens IVT</span></div>
+</div>
+<div class="reveal" style="background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">DISCIPLINES</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Digital Signal Processing</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Digital Communications</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Computer Architecture</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Computer Networks</span><span style="border: 1px solid #4A2C40; border-radius: 999px; padding: 4px 12px; font-size: 14px; color: #F6E9EF">Microprocessor Systems</span></div>
+</div>
+</div>
+</section>
 
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+<section id="honors" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="display: flex; align-items: center; gap: 24px"><h2 style="margin: 0; font-family: Fraunces, serif; font-size: 44px">Honors &amp; Leadership</h2><div style="flex: 1; height: 1px; background: #3A2333"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="reveal" style="flex: 1 1 360px; background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0 0 4px; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">SOCIETIES &amp; DISTINCTIONS</h3>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>Theta Tau Professional Engineering Fraternity</span></div>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>National Society of Black Engineers (NSBE)</span></div>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>Society of Women Engineers (SWE)</span></div>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>Institute of Electrical and Electronics Engineers (IEEE)</span></div>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>bp HBCU Fellow</span></div>
+<div style="display: flex; gap: 12px"><span style="color: #FF7EB6">◆</span><span>Eligible for U.S. Security Clearance</span></div>
+</div>
+<div class="reveal" style="flex: 1 1 360px; background: #1C1119; border: 1px solid #3A2333; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0 0 4px; font-size: 15px; letter-spacing: 0.08em; color: #FF7EB6">LEADERSHIP</h3>
+<h4 style="margin: 0; font-family: Fraunces, serif; font-size: 21px">Project Manager</h4>
+<div style="color: #A98C9B; font-size: 15px">Senior Design · Aug 2026 — Present</div>
+<p style="margin: 0; color: #D9C4CF">Lead a six-person engineering team from concept to prototype, running meetings, timelines and design reviews, and keeping our advisors and sponsors in the loop.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" style="max-width: 820px; margin: 0 auto; padding: 96px 40px 80px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<h2 class="reveal" style="margin: 0; font-family: Fraunces, serif; font-size: 52px; line-height: 1.1">Let's <span style="font-style: italic; font-weight: 500; color: #FF7EB6">Connect</span></h2>
+<p style="margin: 0; color: #D9C4CF; font-size: 18px">I'm graduating in May 2027 and looking for entry-level <span style="color: #FF7EB6; font-weight: 700">systems engineering</span> or <span style="color: #FF7EB6; font-weight: 700">manufacturing engineering</span> roles. Feel free to reach out.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px">
+<a href="mailto:dennisashley423@gmail.com" style="border: 1.5px solid #4A2C40; border-radius: 999px; padding: 11px 22px; font-weight: 500; min-height: 44px; box-sizing: border-box">dennisashley423@gmail.com</a>
+<a href="https://www.linkedin.com/in/ashley-dennis-9740a7230" target="_blank" rel="noopener" style="border: 1.5px solid #4A2C40; border-radius: 999px; padding: 11px 22px; font-weight: 500; min-height: 44px; box-sizing: border-box">LinkedIn</a>
+<a href="https://github.com/dennisashley10" target="_blank" rel="noopener" style="border: 1.5px solid #4A2C40; border-radius: 999px; padding: 11px 22px; font-weight: 500; min-height: 44px; box-sizing: border-box">GitHub</a>
+<a href="assets/Ashley_Dennis_Resume.pdf" target="_blank" rel="noopener" style="border: 1.5px solid #4A2C40; border-radius: 999px; padding: 11px 22px; font-weight: 500; min-height: 44px; box-sizing: border-box">Resume</a>
+</div>
+</section>
+
+<footer style="max-width: 1200px; margin: 0 auto; padding: 28px 40px; border-top: 1px solid #3A2333; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #A98C9B">
+<span>© 2026 Ashley Dennis</span><span>Built with curiosity ✦</span>
+</footer>
+</div>
 </body>
 </html>
